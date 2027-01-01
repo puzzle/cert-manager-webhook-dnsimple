@@ -2,6 +2,22 @@ apiVersion: v1
 entries:
   cert-manager-webhook-dnsimple:
   - apiVersion: v1
+    appVersion: v0.1.19
+    created: "2027-01-01T19:13:37.895451526Z"
+    description: cert-manager webhook solver for ACME DNS01 challenge via DNSimple
+    digest: 7d4dad5d3a462af13e716c86751a9c158a438c2cbb0d09fdc37ffe1aaca74a21
+    home: https://github.com/puzzle/cert-manager-webhook-dnsimple
+    maintainers:
+    - email: container@puzzle.ch
+      name: Puzzle ITC
+      url: https://www.puzzle.ch
+    name: cert-manager-webhook-dnsimple
+    sources:
+    - https://github.com/puzzle/cert-manager-webhook-dnsimple
+    urls:
+    - https://github.com/puzzle/cert-manager-webhook-dnsimple/releases/download/cert-manager-webhook-dnsimple-0.1.21/cert-manager-webhook-dnsimple-0.1.21.tgz
+    version: 0.1.21
+  - apiVersion: v1
     appVersion: v0.1.18
     created: "2026-12-02T09:42:07.309994707Z"
     description: cert-manager webhook solver for ACME DNS01 challenge via DNSimple
@@ -403,4 +419,4 @@ entries:
     urls:
     - https://github.com/neoskop/cert-manager-webhook-dnsimple/releases/download/cert-manager-webhook-dnsimple-0.0.1/cert-manager-webhook-dnsimple-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-02T09:42:07.310116934Z"
+generated: "2027-01-01T19:13:37.895584986Z"
